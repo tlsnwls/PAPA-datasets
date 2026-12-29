@@ -1,5 +1,7 @@
 # PAPA datasets
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25741761.svg)](https://doi.org/10.5281/zenodo.25741761)
+
 These datasets accompany *PAPA: Pressure-Aware Pod Autoscaling for Cloud-Native Containerized Workloads*. They connect CPU Pressure Stall Information (PSI) with resource contention, client latency, pressure forecasts and scaling decisions.
 
 To check the prediction results, follow the [offline verification steps](#verify-the-pressure-forecasts). To compare autoscalers, start with the two `run-metrics.csv` files linked below. Neither task requires a Kubernetes cluster.
