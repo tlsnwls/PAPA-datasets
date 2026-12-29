@@ -1,0 +1,114 @@
+{
+  "by_replica": {
+    "1": {
+      "down_crossings": 13,
+      "dynamic_runs": 9,
+      "runs": 24,
+      "steady_runs": 15,
+      "up_crossings": 21
+    },
+    "2": {
+      "down_crossings": 11,
+      "dynamic_runs": 12,
+      "runs": 27,
+      "steady_runs": 15,
+      "up_crossings": 12
+    },
+    "3": {
+      "down_crossings": 9,
+      "dynamic_runs": 22,
+      "runs": 38,
+      "steady_runs": 16,
+      "up_crossings": 11
+    },
+    "4": {
+      "down_crossings": 4,
+      "dynamic_runs": 11,
+      "runs": 30,
+      "steady_runs": 19,
+      "up_crossings": 3
+    }
+  },
+  "combined": {
+    "discovered": 124,
+    "eligible": 119,
+    "excluded": 5,
+    "workload_groups": 49
+  },
+  "created_utc": "2026-10-02T05:00:04.484900+00:00",
+  "criteria": {
+    "dropped_iterations": 0,
+    "fixed_replicas": true,
+    "max_http_failure_rate": 0.005,
+    "pressure_threshold": 0.24,
+    "response_contract_failures": 0,
+    "restart_max": 0,
+    "sha_verification": false,
+    "technical_valid": true
+  },
+  "new": {
+    "discovered": 6,
+    "eligible": 6
+  },
+  "old": {
+    "discovered": 118,
+    "eligible": 113
+  },
+  "rejection_reasons": {
+    "controller_trace_missing": 1,
+    "http_failure_rate_above_0p5_percent": 3,
+    "no_target_rows": 1,
+    "technical_invalid": 2
+  },
+  "samples": {
+    "20": {
+      "by_family": {
+        "dynamic": 1692,
+        "steady": 946
+      },
+      "by_replica": {
+        "1": 448,
+        "2": 707,
+        "3": 961,
+        "4": 522
+      },
+      "future_threshold_entries": 49,
+      "runs": 119,
+      "samples": 2638,
+      "workload_groups": 49
+    },
+    "40": {
+      "by_family": {
+        "dynamic": 1692,
+        "steady": 926
+      },
+      "by_replica": {
+        "1": 446,
+        "2": 702,
+        "3": 957,
+        "4": 513
+      },
+      "future_threshold_entries": 77,
+      "runs": 119,
+      "samples": 2618,
+      "workload_groups": 49
+    },
+    "60": {
+      "by_family": {
+        "dynamic": 1692,
+        "steady": 905
+      },
+      "by_replica": {
+        "1": 443,
+        "2": 698,
+        "3": 953,
+        "4": 503
+      },
+      "future_threshold_entries": 103,
+      "runs": 119,
+      "samples": 2597,
+      "workload_groups": 49
+    }
+  },
+  "schema": "resnet-multireplica-curation-v1"
+}

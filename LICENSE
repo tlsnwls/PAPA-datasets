@@ -1,0 +1,47 @@
+PAPA datasets
+
+The following terms apply to different materials. Any specific third-party
+notices take precedence for the materials they identify.
+
+1. Research data and documentation (CC-BY-4.0)
+
+Copyright (c) 2026 Woojin Shin
+
+To the extent that the contributors hold applicable rights, the original
+measurements, curated data, analysis tables, research metadata, reports
+and documentation in data/, the top-level README.md and the recorded
+verification output in scripts/prediction/expected-output.txt are
+licensed under Creative Commons Attribution 4.0 International.
+The predictor files listed in section 2 are excluded from this section.
+
+Full text: LICENSE-DATA
+https://creativecommons.org/licenses/by/4.0/
+
+Suggested attribution:
+Hanyang University Distributed Cloud Computing Lab.. PAPA datasets. https://github.com/tlsnwls/PAPA-datasets
+Creative Commons Attribution 4.0 International.
+https://creativecommons.org/licenses/by/4.0/
+Indicate any modifications when sharing adapted material.
+
+2. Software and fitted predictors (MIT)
+
+The original PAPA code and supporting software files in scripts/ (except
+the verification output identified above), and the fitted PAPA predictor
+files matching the following pattern, are licensed under the MIT License.
+
+data/resnet-app-prediction/metadata/resnet-ridge-multireplica-h*.json
+
+Full text and copyright notice: LICENSE-CODE
+
+3. External material
+
+These grants cover only rights the licensors can grant. No rights are
+asserted over public-domain material or unprotected facts. Neither grant
+relicenses third-party software, pretrained ResNet-50 weights, input images,
+or the underlying NASA-HTTP server logs. The PAPA Ridge predictors forecast
+CPU pressure and are separate from the pretrained classifier.
+
+Some workload schedules use aggregate request rates derived from NASA-HTTP.
+Source: NASA Kennedy Space Center, NASA-HTTP (1995), collected by Jim
+Dumoulin and contributed by Martin Arlitt and Carey Williamson.
+https://ita.ee.lbl.gov/html/contrib/NASA-HTTP.html

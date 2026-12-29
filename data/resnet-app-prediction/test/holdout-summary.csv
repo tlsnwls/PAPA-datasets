@@ -1,0 +1,9 @@
+plan_index,replicas,workload,condition,schedule_file,status,latest_attempt
+1,1,ramp,r1-ramp,schedule-r1-ramp.csv,eligible,attempt01
+2,4,trace,r4-trace,schedule-r4-trace.csv,eligible,attempt01
+3,2,trace,r2-trace,schedule-r2-trace.csv,eligible,attempt01
+4,3,ramp,r3-ramp,schedule-r3-ramp.csv,eligible,attempt02
+5,4,ramp,r4-ramp,schedule-r4-ramp.csv,eligible,attempt01
+6,1,trace,r1-trace,schedule-r1-trace.csv,eligible,attempt01
+7,3,trace,r3-trace,schedule-r3-trace.csv,eligible,attempt03
+8,2,ramp,r2-ramp,schedule-r2-ramp.csv,eligible,attempt01

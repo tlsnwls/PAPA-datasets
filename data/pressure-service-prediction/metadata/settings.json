@@ -1,0 +1,32 @@
+{
+  "schema": "papa-trackb-predictor-freeze-v1",
+  "created_utc": "2026-08-24T06:01:14.373858+00:00",
+  "target": "psi_ema_max_hl40",
+  "thresholds": {
+    "low": 0.15,
+    "nominal": 0.2,
+    "high": 0.25
+  },
+  "model": "Ridge",
+  "feature_set": "PSI+Throttle",
+  "features": [
+    "psi_ema_max_hl40",
+    "throttle_mean"
+  ],
+  "horizon_s": 20,
+  "window_steps": 30,
+  "cadence_s": 20,
+  "rationale": "H20 was selected from H20/H40/H60 development evaluation. Ridge with PSI+Throttle achieved the lowest mean validation RMSE (0.016956), improved RMSE by approximately 22.5% over persistence and 14.6% over PSI-only Ridge, and remained deterministic. LSTM did not provide a stable multi-seed advantage, while adding CPU did not improve H20 continuous prediction.",
+  "evidence": {
+    "ablation_metrics": {
+      "path": "data/pressure-service-prediction/validation/future_psi_validation_metrics.csv",
+      "sha256": "74526572df7a48fa22ea7b584d7baaff954defa029ba640f174c98c17a9d11f8"
+    }
+  },
+  "next_stage_rules": [
+    "Open D exactly once for held-out offline evaluation.",
+    "Do not retune target, aggregation, threshold, horizon, feature set, model, or hyperparameters using D.",
+    "Use E only for shadow timing after D.",
+    "Use F only for closed-loop evaluation after E."
+  ]
+}

@@ -1,0 +1,14 @@
+Pressure-service: validation RMSE reduction vs PSI alone = 14.62%
+Pressure-service: max |refit - logged| = 1.9e-15
+       model   n     rmse      mae
+Frozen-Ridge 588 0.011078 0.007211
+ Persistence 588 0.012096 0.006090
+Pressure-service: 0/2 threshold crossings anticipated.
+ResNet-app: H=20s, n=2638, alpha=10, validation RMSE=0.0148955335
+ResNet-app: H=40s, n=2618, alpha=10, validation RMSE=0.0235721218
+ResNet-app: H=60s, n=2597, alpha=1, validation RMSE=0.0310570127
+ResNet-app: max |refit - logged| = 1.17e-15
+ridge: n=680, RMSE=0.03779165, MAE=0.02658831
+persistence: n=680, RMSE=0.04305833, MAE=0.03062896
+ResNet-app: 11/21 threshold crossings anticipated, median lead 20.000 s.
+PASS: RQ3 validation, refit and test comparisons.

@@ -1,0 +1,56 @@
+{
+  "cadence_seconds": 20,
+  "coefficients": [
+    -0.006036491706284664,
+    -0.00458169782420637,
+    -0.00016462540694673643,
+    -0.01219567630887404,
+    0.11483004483515744,
+    0.018531542511537505
+  ],
+  "ema_half_life_seconds": 40,
+  "features": [
+    "psi_ema_max_hl40",
+    "throttle_mean"
+  ],
+  "flatten_order": "time-major-feature-minor",
+  "history_steps": 3,
+  "horizon_seconds": 20,
+  "intercept": 0.18026127668041392,
+  "metadata": {
+    "external_holdout_required": true,
+    "grouped_oof_gate": {
+      "checks": {
+        "mae_improvement_at_least_10_percent": true,
+        "rmse_improvement_at_least_10_percent": true,
+        "threshold_recall_at_least_0p75": true,
+        "threshold_recall_not_below_persistence": true
+      },
+      "mae_improvement_fraction": 0.13984825266559917,
+      "passed": true,
+      "rmse_improvement_fraction": 0.12334797521187443
+    },
+    "replicas": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "ridge_alpha": 10.0,
+    "training_method": "hierarchically weighted residual Ridge",
+    "training_runs": 119,
+    "training_samples": 2638,
+    "training_workload_groups": 49
+  },
+  "metric_window_seconds": 60,
+  "model_type": "ridge-normalized-linear",
+  "normalization_mean": [
+    0.1780398042119194,
+    0.46405164722299724
+  ],
+  "normalization_std": [
+    0.11152874537855806,
+    0.15799594241395623
+  ],
+  "schema_version": 1
+}
